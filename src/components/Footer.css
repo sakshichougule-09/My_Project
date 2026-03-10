@@ -1,0 +1,120 @@
+.pe-footer {
+  background: #0b5f6a;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= TOP SECTION ================= */
+.pe-footer-top {
+  padding: 50px 20px;
+}
+
+.pe-footer-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+}
+
+.pe-footer h4 {
+  margin-bottom: 15px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.pe-footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pe-footer ul li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #e0f2f1;
+  cursor: pointer;
+}
+
+.pe-footer ul li:hover {
+  text-decoration: underline;
+}
+
+/* ================= SOCIAL ================= */
+.pe-social {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.pe-social svg {
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.pe-social svg:hover {
+  transform: scale(1.2);
+}
+
+/* ================= PAYMENTS ================= */
+.pe-payments {
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 20px;
+  text-align: center;
+}
+
+.pe-payments p {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #b2ebf2;
+}
+
+/* ✅ Horizontal container */
+.pe-payment-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: nowrap;
+}
+
+/* ✅ Payment IMAGES (Paytm, GPay, PhonePe...) */
+.pe-payment-icons img {
+  height: 30px;           /* 🔥 PERFECT SIZE */
+  width: auto;
+  background: #ffffff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  object-fit: contain;
+}
+
+/* ✅ Card Icons (Visa, Mastercard, Rupee) */
+.pe-payment-icons svg {
+  width: 42px;
+  height: 26px;
+  background: #ffffff;
+  color: #0b5f6a;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+
+/* Hover effect */
+.pe-payment-icons img:hover,
+.pe-payment-icons svg:hover {
+  transform: scale(1.08);
+  transition: transform 0.3s;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .pe-payment-icons {
+    flex-wrap: wrap;
+  }
+}
+
+/* ================= BOTTOM ================= */
+.pe-footer-bottom {
+  background: #084c55;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
